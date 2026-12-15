@@ -20,7 +20,7 @@ const DEFAULT_BASE_URL = 'https://api.atlascloud.ai/v1';
 
 export default class AtlasCloudProvider extends BaseProvider {
   name = 'Atlas Cloud';
-  getApiKeyLink = 'https://www.atlascloud.ai/console/api-keys';
+  getApiKeyLink = 'https://www.atlascloud.ai/console/api-keys?utm_source=github&utm_medium=link&utm_campaign=upage';
 
   staticModels: ModelInfo[] = [];
 

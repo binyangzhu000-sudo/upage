@@ -169,7 +169,7 @@ UPage 现在将“页面生成能力”和“图片理解能力”解耦处理�
 | <span className="api-key-highlight">`PROVIDER_API_KEY`</span> | Atlas Cloud API 密钥 | - | 是（如果使用 Atlas Cloud） |
 
 :::info
-前往 [Atlas Cloud](https://console.atlascloud.ai/api-keys) 获取 API 密钥。模型列表会通过 Atlas Cloud 的 `/v1/models` 接口动态获取。
+前往 [Atlas Cloud](https://console.atlascloud.ai/api-keys?utm_source=github&utm_medium=link&utm_campaign=upage) 获取 API 密钥。模型列表会通过 Atlas Cloud 的 `/v1/models` 接口动态获取。
 
 使用示例：`-e "LLM_PROVIDER=Atlas Cloud" -e PROVIDER_API_KEY=your-atlascloud-api-key`
 :::
